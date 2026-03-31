@@ -1,0 +1,108 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: radial-gradient(circle at top, #0f2027, #0b0c1a, #000);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CALCULADORA */
+#calculator {
+    width: 320px;
+    border-radius: 20px;
+    background: rgba(20, 20, 40, 0.9);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 25px #00f0ff44, 0 0 50px #00f0ff22;
+    overflow: hidden;
+    border: 1px solid #00f0ff33;
+}
+
+/* HISTÓRICO */
+#history {
+    height: 30px;
+    padding: 10px 15px 0;
+    font-size: 0.9em;
+    color: #888;
+    text-align: right;
+}
+
+/* DISPLAY */
+#display {
+    font-size: 2.5em;
+    padding: 25px;
+    text-align: right;
+    color: #00f0ff;
+    background: linear-gradient(135deg, #0a0a1a, #1a1a2e);
+    border-bottom: 1px solid #00f0ff33;
+    text-shadow: 0 0 10px #00f0ff;
+}
+
+/* BOTÕES */
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* BOTÃO CLEAR */
+#clear {
+    background: linear-gradient(135deg, #ff3c3c, #ff0000);
+    font-weight: bold;
+}
+
+#clear:hover {
+    box-shadow: 0 0 20px #ff0000;
+}
+
+
+/* BOTÃO BASE */
+button {
+    padding: 20px;
+    font-size: 1.4em;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    background: #111;
+    transition: all 0.2s ease;
+    border: 1px solid #1f1f3a;
+}
+
+/* EFEITO HOVER */
+button:hover {
+    background: #1a1a2e;
+    box-shadow: 0 0 10px #00f0ff;
+    transform: scale(1.05);
+}
+
+/* BOTÃO ATIVO (clique) */
+button:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px #00f0ff;
+}
+
+/* BOTÕES DE OPERAÇÃO */
+.op {
+    background: linear-gradient(135deg, #ff00cc, #3333ff);
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 0 10px #ff00cc66;
+}
+
+.op:hover {
+    background: linear-gradient(135deg, #ff33dd, #5555ff);
+    box-shadow: 0 0 20px #ff00cc;
+}
+
+/* BOTÃO IGUAL (=) destaque */
+button:last-child {
+    background: linear-gradient(135deg, #00f0ff, #00ff9f);
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 0 15px #00f0ff;
+}
+
+button:last-child:hover {
+    box-shadow: 0 0 25px #00f0ff;
+}
